@@ -1,0 +1,9 @@
+{
+    "name": "solomono/test",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
